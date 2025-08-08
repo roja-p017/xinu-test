@@ -16,11 +16,13 @@
 #include <nvram.h>
 #include <conf.h>
 #include <framebuffer.h>
+#include <app.h>
 
 const struct centry commandtab[] = {
 #if NETHER
     {"arp", FALSE, xsh_arp},
 #endif
+    {"app", TRUE, xsh_app},
     {"clear", TRUE, xsh_clear},
     {"date", FALSE, xsh_date},
 #if USE_TLB

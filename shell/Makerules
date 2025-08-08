@@ -30,6 +30,9 @@ C_FILES += xsh_arp.c xsh_ethstat.c xsh_nc.c xsh_netdown.c xsh_netemu.c xsh_netst
 # TAR commands
 C_FILES += xsh_tar.c
 
+# APP commands
+C_FILES += xsh_app.c
+
 # Turtle Graphics commands
 C_FILES += xsh_turtle.c
 
